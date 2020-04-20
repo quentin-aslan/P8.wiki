@@ -8,7 +8,7 @@ Nous allons faire **5 tests de performance sur les deux applications**, nous fer
 ## Résultats des tests
 ### Tests réalisés avec l'outil _Network_ de Google Chrome
 **Notre application :**
-|         todolistme.net        | 1      | 2      | 3      | 4      | 5      | TOTAL    |
+|         todoapp        | 1      | 2      | 3      | 4      | 5      | TOTAL    |
 |:-----------------------------:|--------|--------|--------|--------|--------|----------|
 |            Requêtes           | 100    | 99     | 99     | 99     | 99     | 99       |
 |           Ressources          | 3.2 mb | 3.2 mb | 3.2 mb | 3.2 mb | 3.2 mb | 3.2 mb   |
