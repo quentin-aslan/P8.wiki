@@ -34,7 +34,7 @@ Nous allons faire **5 tests de performance sur les deux applications**, nous fer
 Les résultats ci-dessus nous montre que l’application todolistme.net est beaucoup moins performante que notre application, cela s’explique car plusieurs facteurs la ralentissent :
 
 1. La publicité: en effet cette application affiche de la pub le temps de chargement est donc ralenti.
-2. Les images: le site utilise de nombreuses images ce qui le pénalise par rapport à notre application et il faut faire attention à utiliser les bons formats d’image tel que _JPEG_ou _PNG_afin d’optimiser le chargement.
+2. Les images: le site utilise de nombreuses images ce qui le pénalise par rapport à notre application et il faut faire attention à utiliser les bons formats d’image tel que _JPEG_ ou _PNG_ afin d’optimiser le chargement.
 3. Le contenu: todolistme.net propose davantage de fonctionnalités que notre application et leur IHM est beaucoup plus chargé, le DOM met donc fatalement plus de temps à charger.
 
 Les deux applications utilisent des sources Javascript et CSS non compressées, or ceci pourrait être optimisé, en production il est essentiel de compresser les fichiers sources afin d’optimiser le chargement.
