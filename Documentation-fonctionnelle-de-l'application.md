@@ -15,17 +15,17 @@ Pour ajouter une tâche il vous faut écrire l'intitulé de celle-ci dans le cha
 
 ## Modifier une tâche
 
-Une fois votre tâche ajoutée si vous voulez la modifier il vous suffit de cliquez deux fois dessus.
+Une fois une tâche ajoutée pour la modifier il vous suffit de cliquez deux fois dessus.
 
 Vous pourrez ensuite modifier son intitulé.
 
 ## Supprimer une tâche
 
-Si vous voulez supprimer une tâche de la liste alors vous pouvez la supprimer en **passant votre souris dessus et en cliquant sur la croix rouge tout à droite**.
+Pour supprimer une tâche de la liste alors vous pouvez la supprimer en **passant votre souris dessus et en cliquant sur la croix rouge tout à droite**.
 
 ## Terminer une tâche
 
-Une fois que vous avez effectué une tâche il vous faut cliquer sur le cercle à droite de celle-ci pour la marquer comme _terminée_
+Pour terminer une tâche il vous faut cliquer sur le cercle à droite de celle-ci pour la marquer comme _terminée_
 
 ## Afficher toutes les tâches **actives**
 
