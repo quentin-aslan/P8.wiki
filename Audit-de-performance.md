@@ -6,6 +6,7 @@ Le site [todolistme.net](http://todolistme.net/) étant hébergé nous allons fa
 Nous allons faire **5 tests de performance sur les deux applications**, nous ferons par la suite la moyenne des 5 tests.
 
 ## Résultats des tests
+### Tests réalisés avec l'outil _Network_ de Google Chrome
 **Notre application :**
 |         todolistme.net        | 1      | 2      | 3      | 4      | 5      | TOTAL    |
 |:-----------------------------:|--------|--------|--------|--------|--------|----------|
@@ -23,6 +24,11 @@ Nous allons faire **5 tests de performance sur les deux applications**, nous fer
 | Téléchargement des ressources | 537 ms  | 383 ms  | 347 ms  | 339 ms  | 416 ms  | 404.4 ms |
 |       Chargement du DOM       | 259 ms  | 256 ms  | 226 ms  | 218 ms  | 255 ms  | 242.8 ms |
 |     Chargement de la page     | 303 ms  | 304 ms  | 276 ms  | 261 ms  | 297 ms  | 288.2 ms |
+
+### Tests réalisés avec l'outil _Lighthouse_ de Google Chrome
+[Audit de notre application](https://quentin-aslan.github.io/P8/audit/quentin-aslan.github_audit.html)
+
+[Audit de todomlistme.net](https://quentin-aslan.github.io/P8/audit/todolistme_audit.html)
 
 ## Conclusion
 Les résultats ci-dessus nous montre que l’application todolistme.net est beaucoup moins performante que notre application, cela s’explique car plusieurs facteurs la ralentissent :
