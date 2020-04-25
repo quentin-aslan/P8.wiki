@@ -1,4 +1,7 @@
 # [Projet 8 - Reprenez et améliorez un projet existant](https://openclassrooms.com/fr/projects/58/assignment)
+
+Le site est hébergé avec GitHubPage : [https://quentin-aslan.github.io/P8/](https://quentin-aslan.github.io/P8/)
+
 ## Sommaire
 * **[Documentation fonctionnelle de l'application](https://github.com/quentin-aslan/P8/wiki/Documentation-fonctionnelle-de-l'application)**
   * [Ajouter une tâche](https://github.com/quentin-aslan/P8/wiki/Documentation-fonctionnelle-de-l'application/#addTodo)
