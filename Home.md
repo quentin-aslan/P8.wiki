@@ -1,5 +1,5 @@
-[Projet 8 - Reprenez et améliorez un projet existant](https://openclassrooms.com/fr/projects/58/assignment)
-# Sommaire
+#[Projet 8 - Reprenez et améliorez un projet existant](https://openclassrooms.com/fr/projects/58/assignment)
+## Sommaire
 * **[Documentation fonctionnelle de l'application](https://github.com/quentin-aslan/P8/wiki/Documentation-fonctionnelle-de-l'application)**
   * [Ajouter une tâche](https://github.com/quentin-aslan/P8/wiki/Documentation-fonctionnelle-de-l'application/#addTodo)
   * [Modifier une tâche](https://github.com/quentin-aslan/P8/wiki/Documentation-fonctionnelle-de-l'application/#editTodo)
