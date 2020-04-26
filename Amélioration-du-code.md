@@ -1,6 +1,6 @@
 # Corrections des bugs
 
-Deux bugs était présent, l'un empêchait l'ajout d'une tâche et l'autre n'attribuait pas d'ID unique.
+Deux bugs étaient présents, l'un empêchait l'ajout d'une tâche et l'autre n'attribuait pas d'ID unique.
 
 ## addItem() - Controller.js 
 
