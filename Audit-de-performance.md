@@ -7,8 +7,8 @@ Nous allons faire **5 tests de performance sur les deux applications**, nous fer
 
 ## Résultats des tests
 ### Tests réalisés avec l'outil _Network_ de Google Chrome
-**Notre application :**
-|         todoapp        | 1      | 2      | 3      | 4      | 5      | TOTAL    |
+**Todolistme.net :**
+|         todolistme.net        | 1      | 2      | 3      | 4      | 5      | TOTAL    |
 |:-----------------------------:|--------|--------|--------|--------|--------|----------|
 |            Requêtes           | 100    | 99     | 99     | 99     | 99     | 99       |
 |           Ressources          | 3.2 mb | 3.2 mb | 3.2 mb | 3.2 mb | 3.2 mb | 3.2 mb   |
@@ -16,8 +16,8 @@ Nous allons faire **5 tests de performance sur les deux applications**, nous fer
 |       Chargement du DOM       | 727 ms | 1.08 s | 952 ms | 1.06 s | 806 ms | 925 ms   |
 |     Chargement de la page     | 1.92 s | 3.82 s | 2.73 s | 2.57 s | 2.24 s | 2.66 s   |
 
-**Todolistme.net**
-|         todolistme.net        | 1       | 2       | 3       | 4       | 5       | TOTAL    |
+**Notre application :**
+|           todoapp             | 1       | 2       | 3       | 4       | 5       | TOTAL    |
 |:-----------------------------:|---------|---------|---------|---------|---------|----------|
 |            Requêtes           | 13      | 13      | 13      | 13      | 13      | 13       |
 |           Ressources          | 59.7 kb | 59.7 kb | 59.7 kb | 59.7 kb | 59.7 kb | 59.7 kb  |
@@ -33,11 +33,23 @@ Nous allons faire **5 tests de performance sur les deux applications**, nous fer
 ## Conclusion
 Les résultats ci-dessus nous montre que l’application todolistme.net est beaucoup moins performante que notre application, cela s’explique car plusieurs facteurs la ralentissent :
 
-1. La publicité: en effet cette application affiche de la pub le temps de chargement est donc ralenti.
-2. Les images: le site utilise de nombreuses images ce qui le pénalise par rapport à notre application et il faut faire attention à utiliser les bons formats d’image tel que _JPEG_ ou _PNG_ afin d’optimiser le chargement.
-3. Le contenu: todolistme.net propose davantage de fonctionnalités que notre application et leur IHM est beaucoup plus chargé, le DOM met donc fatalement plus de temps à charger.
+### Avantage
+#### todolistme.net
+- Le contenu: Todolistme.net propose d'avantage de fonctionnalités que notre application.
+#### TodoApp (Notre application)
+- Pas d'images, pas de publicité, DOM simple, application simple mais rapide.
 
-Les deux applications utilisent des sources Javascript et CSS non compressées, or ceci pourrait être optimisé, en production il est essentiel de compresser les fichiers sources afin d’optimiser le chargement.
+### Désavantage
+#### Todolistme.net
+- La publicité: en effet cette application affiche de la pub le temps de chargement est donc ralenti.
+- Les images: le site utilise de nombreuses images ce qui le pénalise par rapport à notre application.
+- Le contenu: Todolistme.net propose davantage de fonctionnalités que notre application et leur IHM est beaucoup plus chargé, le DOM met donc fatalement plus de temps à charger.
+- Sources Javascript et CSS non compressées.
+#### TodoApp (Notre application)
+- Sources Javascript et CSS non compressées.
 
 ## Amélioration
+- Il faut faire attention à utiliser les bons formats d’image tel que _JPEG_ ou _PNG_ afin d’optimiser le chargement.
+- En production il est essentiel de compresser les fichiers sources afin d’optimiser le chargement.
+
 En plus des points évoqués plus haut, nous pourrions utiliser « Web Pack » c’est un gestionnaire de modules qui permettrait de compresser le Javascript et le CSS.
