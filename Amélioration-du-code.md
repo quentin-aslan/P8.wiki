@@ -7,7 +7,22 @@ Deux bugs étaient présents, l'un empêchait l'ajout d'une tâche et l'autre n'
 C'est une faute de frappe qui empêchait l'utilisateur d'ajouter une tâche, ce bug bloquait donc toute l'application.
 En effet la méthode se nommait _add**d**Item()_ au lieu de _addItem()_.
 
-Voici la correction :
+Avant la correction : 
+
+	Controller.prototype.adddItem = function (title) {
+		var self = this;
+
+		if (title.trim() === '') {
+			return;
+		}
+
+		self.model.create(title, function () {
+			self.view.render('clearNewTodo');
+			self._filter(true);
+		});
+	};
+
+Après la correction :
 
     Controller.prototype.addItem = function (title) {
 
@@ -28,7 +43,13 @@ La créations des ID pouvait provoquer un bug car la façon de les générer ne 
 
 J'ai donc modifier la fonction afin qu'ils soit toujours unique en prenant le nombre de milisecondes depuis 1970 **(Date.now())**
 
-Voici la correction :
+Avant la correction :
+
+    var newId = ""; 
+    // Assign an ID
+    updateData.id = parseInt(newId);
+
+Apres la correction :
 
     Store.prototype.save = function (updateData, callback, id) {
         var data = JSON.parse(localStorage[this._dbName]);
@@ -72,7 +93,52 @@ Cette méthode utilisait de nombreux **if else if**, j'ai donc modifier cela par
  
 La maintenabilité, la lisibilité du code se voie simplifiée, et la performance améliorée.
 
-Voici le code amélioré : 
+Avant l'amélioration : 
+
+	View.prototype.bind = function (event, handler) {
+		var self = this;
+		if (event === 'newTodo') {
+			$on(self.$newTodo, 'change', function () {
+				handler(self.$newTodo.value);
+			});
+
+		} else if (event === 'removeCompleted') {
+			$on(self.$clearCompleted, 'click', function () {
+				handler();
+			});
+
+		} else if (event === 'toggleAll') {
+			$on(self.$toggleAll, 'click', function () {
+				handler({completed: this.checked});
+			});
+
+		} else if (event === 'itemEdit') {
+			$delegate(self.$todoList, 'li label', 'dblclick', function () {
+				handler({id: self._itemId(this)});
+			});
+
+		} else if (event === 'itemRemove') {
+			$delegate(self.$todoList, '.destroy', 'click', function () {
+				handler({id: self._itemId(this)});
+			});
+
+		} else if (event === 'itemToggle') {
+			$delegate(self.$todoList, '.toggle', 'click', function () {
+				handler({
+					id: self._itemId(this),
+					completed: this.checked
+				});
+			});
+
+		} else if (event === 'itemEditDone') {
+			self._bindItemEditDone(handler);
+
+		} else if (event === 'itemEditCancel') {
+			self._bindItemEditCancel(handler);
+		}
+	};
+
+Après l'amélioration : 
 
     View.prototype.bind = function (event, handler) {
         var self = this;
